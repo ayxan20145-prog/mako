@@ -1,0 +1,17 @@
+background-color=#000000CC
+text-color=#FFFFFF
+border-color=#333333
+border-size=1
+border-radius=5
+width=300
+height=100
+margin=10
+padding=5
+font=Roboto 10
+
+[urgency=high]
+border-color=#FF0000
+text-color=#FF0000
+
+[app-name="kew"]
+invisible=1
